@@ -5,9 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TUGAS PBO</title>
     <style>
-        /* Font utama */
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
-        /* Font mewah untuk marquee */
         @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
 
         :root {
@@ -34,7 +32,6 @@
             position: relative;
         }
 
-        /* ---------------- LOADING SCREEN ---------------- */
         .loader-overlay {
             position: fixed;
             inset: 0;
@@ -70,7 +67,6 @@
         @keyframes fadePulse { from {opacity: 0.6;} to {opacity: 1;} }
         .loader-overlay.hidden { opacity: 0; visibility: hidden; }
 
-        /* ---------------- PARTICLES ---------------- */
         .particles {
             position: fixed;
             inset: 0;
@@ -94,7 +90,6 @@
             100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
         }
 
-        /* ---------------- FORM CONTAINER ---------------- */
         .container {
             width: 90%;
             max-width: 600px;
@@ -120,7 +115,6 @@
             50% { transform: translateY(-6px); }
         }
 
-        /* ---------------- MARQUEE ---------------- */
         .scrolling-title {
             font-family: 'Cinzel Decorative', serif;
             color: var(--gold);
@@ -245,13 +239,11 @@
 </head>
 <body>
 
-    <!-- Loading screen -->
     <div class="loader-overlay" id="loader">
         <div class="loader-logo"></div>
         <div class="loader-text">LOADING SYSTEM...</div>
     </div>
 
-    <!-- Floating gold particles -->
     <div class="particles">
         <?php for ($i=0; $i<25; $i++): ?>
             <div class="particle" style="
@@ -262,7 +254,6 @@
         <?php endfor; ?>
     </div>
 
-    <!-- Main Form -->
     <div class="container" id="mainContent">
         <marquee behavior="scroll" direction="left" scrollamount="8">
             <h2 class="scrolling-title">✦ FORM BIODATA ✦ FORM BIODATA ✦ FORM BIODATA ✦</h2>
@@ -335,7 +326,6 @@
 </html>
 
 <?php
-// PHP pindah ke bawah — tetap berfungsi sama
 $nama = $_POST['nama_lengkap'] ?? '';
 $nis = $_POST['nis'] ?? '';
 $jenis_kelamin = $_POST['jenis_kelamin'] ?? '';
